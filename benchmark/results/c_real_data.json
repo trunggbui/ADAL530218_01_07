@@ -1,0 +1,58 @@
+{
+  "TC::Wales": {
+    "Quicksort": 0.000544000,
+    "Mergesort": 0.000567000,
+    "Heapsort": 0.000756000,
+    "Algorithm 1": 0.000449000,
+    "Algorithm 2": 0.000458000,
+    "Algorithm 3": 0.000446000
+  },
+  "TC::West": {
+    "Quicksort": 0.001600000,
+    "Mergesort": 0.001347000,
+    "Heapsort": 0.001793000,
+    "Algorithm 1": 0.001059000,
+    "Algorithm 2": 0.001071000,
+    "Algorithm 3": 0.001140000
+  },
+  "TC::Midlands": {
+    "Quicksort": 0.001334000,
+    "Mergesort": 0.001076000,
+    "Heapsort": 0.001428000,
+    "Algorithm 1": 0.000845000,
+    "Algorithm 2": 0.000831000,
+    "Algorithm 3": 0.000903000
+  },
+  "NSPL::Long": {
+    "Quicksort": null,
+    "Mergesort": 0.227988000,
+    "Heapsort": 0.292199000,
+    "Algorithm 1": 0.211198000,
+    "Algorithm 2": 0.202704000,
+    "Algorithm 3": 0.202433000
+  },
+  "CCFD::V1": {
+    "Quicksort": null,
+    "Mergesort": 0.047081000,
+    "Heapsort": 0.066023000,
+    "Algorithm 1": 0.040380000,
+    "Algorithm 2": 0.037428000,
+    "Algorithm 3": 0.037595000
+  },
+  "CCFD::V2": {
+    "Quicksort": null,
+    "Mergesort": 0.050644000,
+    "Heapsort": 0.066139000,
+    "Algorithm 1": 0.040369000,
+    "Algorithm 2": 0.037300000,
+    "Algorithm 3": 0.037347000
+  },
+  "CCFD::V8": {
+    "Quicksort": null,
+    "Mergesort": 0.045777000,
+    "Heapsort": 0.069025000,
+    "Algorithm 1": 0.039128000,
+    "Algorithm 2": 0.038153000,
+    "Algorithm 3": 0.037443000
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "1000": {
+    "Quicksort": 0.000630350,
+    "Mergesort": 0.000018750,
+    "Heapsort": 0.000001900,
+    "Algorithm 1": 0.000000550,
+    "Algorithm 2": 0.000000600,
+    "Algorithm 3": 0.000005100
+  },
+  "5000": {
+    "Quicksort": 0.015062100,
+    "Mergesort": 0.000127950,
+    "Heapsort": 0.000010500,
+    "Algorithm 1": 0.000001900,
+    "Algorithm 2": 0.000002300,
+    "Algorithm 3": 0.000025800
+  },
+  "10000": {
+    "Quicksort": 0.060201300,
+    "Mergesort": 0.000305900,
+    "Heapsort": 0.000018900,
+    "Algorithm 1": 0.000003500,
+    "Algorithm 2": 0.000004750,
+    "Algorithm 3": 0.000052900
+  },
+  "20000": {
+    "Quicksort": null,
+    "Mergesort": 0.000659300,
+    "Heapsort": 0.000037400,
+    "Algorithm 1": 0.000008600,
+    "Algorithm 2": 0.000008800,
+    "Algorithm 3": 0.000105100
+  },
+  "50000": {
+    "Quicksort": null,
+    "Mergesort": 0.001726400,
+    "Heapsort": 0.000098300,
+    "Algorithm 1": 0.000016100,
+    "Algorithm 2": 0.000022200,
+    "Algorithm 3": 0.000259500
+  },
+  "100000": {
+    "Quicksort": null,
+    "Mergesort": 0.003653200,
+    "Heapsort": 0.000202100,
+    "Algorithm 1": 0.000031400,
+    "Algorithm 2": 0.000043000,
+    "Algorithm 3": 0.000506500
+  },
+  "250000": {
+    "Quicksort": null,
+    "Mergesort": 0.010163333,
+    "Heapsort": 0.000466333,
+    "Algorithm 1": 0.000078667,
+    "Algorithm 2": 0.000107000,
+    "Algorithm 3": 0.001298333
+  },
+  "500000": {
+    "Quicksort": null,
+    "Mergesort": 0.020986333,
+    "Heapsort": 0.000969667,
+    "Algorithm 1": 0.000158667,
+    "Algorithm 2": 0.000214667,
+    "Algorithm 3": 0.002558333
+  }
+}

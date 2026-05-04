@@ -1,0 +1,82 @@
+{
+  "1000": {
+    "Quicksort": 0.000054333,
+    "Mergesort": 0.000043667,
+    "Heapsort": 0.000059000,
+    "Algorithm 1": 0.000033667,
+    "Algorithm 2": 0.000032333,
+    "Algorithm 3": 0.000033000
+  },
+  "5000": {
+    "Quicksort": 0.000325667,
+    "Mergesort": 0.000270000,
+    "Heapsort": 0.000399333,
+    "Algorithm 1": 0.000232000,
+    "Algorithm 2": 0.000231000,
+    "Algorithm 3": 0.000215333
+  },
+  "10000": {
+    "Quicksort": 0.000720333,
+    "Mergesort": 0.000591667,
+    "Heapsort": 0.000772667,
+    "Algorithm 1": 0.000471667,
+    "Algorithm 2": 0.000463667,
+    "Algorithm 3": 0.000432333
+  },
+  "20000": {
+    "Quicksort": 0.001512667,
+    "Mergesort": 0.001219000,
+    "Heapsort": 0.001578333,
+    "Algorithm 1": 0.000979000,
+    "Algorithm 2": 0.000983333,
+    "Algorithm 3": 0.000929667
+  },
+  "50000": {
+    "Quicksort": 0.003986000,
+    "Mergesort": 0.003207667,
+    "Heapsort": 0.004392667,
+    "Algorithm 1": 0.002683000,
+    "Algorithm 2": 0.002669333,
+    "Algorithm 3": 0.002649000
+  },
+  "100000": {
+    "Quicksort": 0.008502000,
+    "Mergesort": 0.006886667,
+    "Heapsort": 0.009341000,
+    "Algorithm 1": 0.005875333,
+    "Algorithm 2": 0.005676667,
+    "Algorithm 3": 0.005722333
+  },
+  "250000": {
+    "Quicksort": 0.022991667,
+    "Mergesort": 0.018447667,
+    "Heapsort": 0.026334000,
+    "Algorithm 1": 0.015869333,
+    "Algorithm 2": 0.015586667,
+    "Algorithm 3": 0.015237667
+  },
+  "500000": {
+    "Quicksort": 0.048222333,
+    "Mergesort": 0.039781000,
+    "Heapsort": 0.056582333,
+    "Algorithm 1": 0.033729333,
+    "Algorithm 2": 0.032794000,
+    "Algorithm 3": 0.032486000
+  },
+  "1000000": {
+    "Quicksort": 0.101419667,
+    "Mergesort": 0.084883333,
+    "Heapsort": 0.126664667,
+    "Algorithm 1": 0.070183333,
+    "Algorithm 2": 0.070022000,
+    "Algorithm 3": 0.069072667
+  },
+  "4000000": {
+    "Quicksort": 0.446974333,
+    "Mergesort": 0.361807000,
+    "Heapsort": 0.736472000,
+    "Algorithm 1": 0.314667333,
+    "Algorithm 2": 0.308645333,
+    "Algorithm 3": 0.307336000
+  }
+}

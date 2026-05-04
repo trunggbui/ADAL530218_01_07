@@ -1,2 +1,5 @@
 .idea/
 .claude/
+# Large benchmark data
+benchmark/data/real/*.csv
+benchmark/data/synthetic/*.json
